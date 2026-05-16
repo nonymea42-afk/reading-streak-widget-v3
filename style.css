@@ -1,0 +1,205 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+
+  background: #f7f1eb;
+
+  font-family: 'Quicksand', sans-serif;
+}
+
+.widget {
+
+  width: 320px;
+
+  background: #fffaf6;
+
+  border: 2px solid #e7d8cb;
+
+  border-radius: 28px;
+
+  padding: 28px;
+
+  box-shadow:
+    0 10px 30px rgba(194, 169, 145, 0.15);
+
+  text-align: center;
+
+  position: relative;
+
+  transition: 0.25s ease;
+}
+
+.widget.pop {
+  transform: scale(1.03);
+}
+
+.sparkles {
+  color: #c9b4e4;
+  font-size: 18px;
+
+  margin-bottom: 6px;
+}
+
+h1 {
+  margin: 0;
+
+  font-size: 30px;
+
+  color: #6d5b4d;
+
+  font-weight: 600;
+
+  margin-bottom: 22px;
+}
+
+.card {
+
+  background: #fffefc;
+
+  border: 2px solid #e6d6c7;
+
+  border-radius: 22px;
+
+  padding: 20px;
+
+  margin-bottom: 20px;
+
+  box-shadow:
+    inset 0 2px 0 rgba(255,255,255,0.8);
+}
+
+.fire {
+  font-size: 34px;
+}
+
+.streak-number {
+
+  font-size: 76px;
+
+  color: #70584b;
+
+  font-weight: bold;
+
+  line-height: 1;
+
+  animation: float 3s ease-in-out infinite;
+}
+
+.days {
+
+  color: #9a8474;
+
+  margin-top: 5px;
+
+  font-size: 18px;
+}
+
+.goal-text {
+
+  font-size: 14px;
+
+  color: #8e7b6d;
+
+  margin-bottom: 8px;
+}
+
+.progress-container {
+
+  width: 100%;
+  height: 14px;
+
+  background: #efe6dd;
+
+  border-radius: 30px;
+
+  overflow: hidden;
+
+  margin-bottom: 18px;
+}
+
+.progress-bar {
+
+  height: 100%;
+
+  width: 0%;
+
+  border-radius: 30px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #cdb4f6,
+      #e7c6ff
+    );
+
+  transition: width 0.4s ease;
+}
+
+#status {
+
+  color: #9c897a;
+
+  font-size: 14px;
+
+  margin-bottom: 18px;
+}
+
+button {
+
+  border: none;
+
+  background: #d8c4f0;
+
+  color: #5f4c66;
+
+  padding: 14px 22px;
+
+  border-radius: 16px;
+
+  font-size: 15px;
+
+  font-family: inherit;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+
+  box-shadow:
+    0 4px 10px rgba(200,180,230,0.4);
+}
+
+button:hover {
+
+  transform: translateY(-2px);
+
+  background: #cfb7ef;
+}
+
+button:active {
+
+  transform: scale(0.96);
+}
+
+@keyframes float {
+
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Reading Streak</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="widget" id="widget">
+
+    <div class="sparkles">✦ ✧</div>
+
+    <h1>reading streak 🐰</h1>
+
+    <div class="card">
+
+      <div class="fire">🔥</div>
+
+      <div class="streak-number" id="streak">
+        0
+      </div>
+
+      <div class="days">
+        days
+      </div>
+
+    </div>
+
+    <div class="goal-text">
+      weekly goal · 7 days
+    </div>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <p id="status">
+      no reading today yet
+    </p>
+
+    <button onclick="logReading()">
+      i read today ✎
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
